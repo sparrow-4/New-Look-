@@ -15,7 +15,7 @@ const BottomNav = () => {
 
   return (
     <div className="fixed bottom-0 right-0 left-0 bg-[#262626] p-2 h-16 flex justify-around items-center">
-      <button className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#343434] text-[#f5f5f5] hover:bg-[#3d3d3d] transition">
+      <button onClick={() => navigate('/')} className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#343434] text-[#f5f5f5] hover:bg-[#3d3d3d] transition">
         <FaHome size={20} />
         <span>Home</span>
       </button>
